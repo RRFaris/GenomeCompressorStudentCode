@@ -16,16 +16,35 @@
  *  @author Robert Sedgewick
  *  @author Kevin Wayne
  *  @author Zach Blick
+ *  @author Ryan Faris
  */
 public class GenomeCompressor {
+    public static final int A = 0;
+    public static final int G = 1;
+    public static final int C = 2;
+    public static final int T = 3;
+
+    public static final int BITS_PER_CHAR = 2;
 
     /**
      * Reads a sequence of 8-bit extended ASCII characters over the alphabet
      * { A, C, T, G } from standard input; compresses and writes the results to standard output.
      */
     public static void compress() {
+        // Read in file
+        String str = BinaryStdIn.readString();
+        int length = str.length();
 
-        // TODO: complete the compress() method
+        for (int i = 0; i < length; i++) {
+            if (str.charAt(i) == 'A')
+                BinaryStdOut.write(A, BITS_PER_CHAR);
+            else if (str.charAt(i) == 'G')
+                BinaryStdOut.write(G, BITS_PER_CHAR);
+            else if (str.charAt(i) == 'C')
+                BinaryStdOut.write(C, BITS_PER_CHAR);
+            else if (str.charAt(i) == 'T')
+                BinaryStdOut.write(T, BITS_PER_CHAR);
+        }
 
         BinaryStdOut.close();
     }
@@ -35,7 +54,17 @@ public class GenomeCompressor {
      */
     public static void expand() {
 
-        // TODO: complete the expand() method
+        while (!BinaryStdIn.isEmpty()) {
+            char c = BinaryStdIn.readChar(BITS_PER_CHAR);
+            if (c == A)
+                BinaryStdOut.write("A");
+            else if (c == G)
+                BinaryStdOut.write("G");
+            else if (c == C)
+                BinaryStdOut.write("C");
+            else if (c == T)
+                BinaryStdOut.write("T");
+        }
 
         BinaryStdOut.close();
     }

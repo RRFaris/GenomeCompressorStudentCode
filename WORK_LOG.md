@@ -1,9 +1,9 @@
 Name: YOUR NAME HERE
 
-| Date    |  Time  |                                     Update |
-|:--------|:------:|-------------------------------------------:|
-| April 5 | 9-10pm | I tried to write abstract, efficient code. |
-|         |        |                                            |
+| Date        |    Time     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     Update |
+|:------------|:-----------:|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|
+| November 13 | 1:30-1:45pm | I started by looking through all of the functions in the BinaryStdOut and BinaryStdIn classes. Then, I went over to my genome compressor class and began to add some final variables to the top to represent each character. I initially tried settign them as binary sequences like 11, 10, 01, and 00, but I realized that was not how ints worked. I'm pretty sure there is a way to do it that way, but I just felt like using the numbers 0, 1, 2, and 3 to represent A, T, C, and G. |
+| November 16 |  4:54-5:10  |                                                 I originally started by looking through Mr. Blick's compressor to look at the syntax and functions that I should be using. From that, I cooked up a compressor, but I couldn't tell if it worked. So, I coded the function to expand it, and at first, it seemed like it worked. However, upon closer examination, I realized that my compressor failed to compress, or decompress the lastt 3 A's at the end of the file for some reason. |
 
 
 To add a new row to the table, click into a cell and then hit shift-enter.
